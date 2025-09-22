@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingrese texto"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etString"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:hint="Escriba aquí..."/>
+
+        <Button
+            android:id="@+id/btnToggleCase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Convertir mayúscula/minúscula"
+            android:layout_marginTop="8dp"/>
+        <Button
+            android:id="@+id/btnCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contar vocales y consonantes"
+            android:layout_marginTop="6dp"/>
+        <Button
+            android:id="@+id/btnRemoveVowels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Eliminar vocales"
+            android:layout_marginTop="6dp"/>
+        <Button
+            android:id="@+id/btnWordCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Número de palabras"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/tvStringResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
